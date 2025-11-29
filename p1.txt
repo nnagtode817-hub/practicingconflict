@@ -1,1 +1,1 @@
-"Hi this git conflict"
+"Hi this git conflict" branch1"
