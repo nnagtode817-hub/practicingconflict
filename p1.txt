@@ -1,1 +1,1 @@
-"Hi this git conflict"
+"Hello from master"
